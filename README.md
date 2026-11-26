@@ -10,22 +10,21 @@
 
 ## About
 
-For the last three years I've been a **Senior Data Scientist at a large enterprise in aviation**, working on AI systems: RAG over large technical document sets, FastAPI agent pipelines with MCP tools, forecasting models and NLP pipelines, deployed on Azure. Before that, NLP, time series and banking models. **7 years** in total.
+Senior Data Scientist at a large enterprise in aviation for the last three years. I build RAG search over large technical document sets, agent pipelines in FastAPI with MCP tools, and forecasting and NLP models, all on Azure. Before that I worked on NLP, time series and banking models. Seven years in total.
 
-## What I build
+## What I work on
 
-- **RAG assistants** over large document sets, with answers that cite the source and page.
-- **LLM agents** that call tools and APIs: FastAPI services, MCP tools, function calling.
-- **ML models** for forecasting and classification, with evaluations that show how well they work.
-- **Production deployments** on Azure or GCP, not notebook demos.
+- RAG over large document sets, with answers linked to the source page
+- LLM agents that call tools and APIs (FastAPI, MCP, function calling)
+- Forecasting and classification models, measured against a baseline
 
 ## Things I've built
 
 | Project | What it is | |
 | --- | --- | --- |
-| **[Magipilot](https://github.com/celalakcelikk/magipilot)** | VS Code extension that gives you ghost-text completions from a local model and puts your Claude Code and Codex subscriptions into Copilot Chat. | [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Install-007acc)](https://marketplace.visualstudio.com/items?itemName=celalakcelikk.magipilot) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) |
-| **[Universal Doc Chat](https://github.com/celalakcelikk/universal-doc-chat)** | RAG chat over a document set. Routes each question with function calling and links the answer to its source file and page. | ![RAG](https://img.shields.io/badge/RAG-555) ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white) |
-| **[Weather GPT Assistant](https://github.com/celalakcelikk/weather-gpt-assistant)** | Small demo of OpenAI function calling against a live weather API. | ![Function calling](https://img.shields.io/badge/Function%20calling-555) ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white) |
+| **[Magipilot](https://github.com/celalakcelikk/magipilot)** | VS Code extension. Ghost-text completions from a local model, and Claude Code and Codex subscriptions as chat models in Copilot Chat. | [![VS Code Marketplace](https://img.shields.io/badge/VS%20Code%20Marketplace-Install-007acc)](https://marketplace.visualstudio.com/items?itemName=celalakcelikk.magipilot) ![TypeScript](https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white) |
+| **[Universal Doc Chat](https://github.com/celalakcelikk/universal-doc-chat)** | RAG chat over a set of PDFs. Function calling routes each question, and answers link to the source page. | ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white) |
+| **[Weather GPT Assistant](https://github.com/celalakcelikk/weather-gpt-assistant)** | Small demo of OpenAI function calling against a live weather API. | ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white) |
 | **[craftsperson-env](https://github.com/celalakcelikk/craftsperson-env)** | Python library that loads YAML, TOML, JSON, XML and .env config into `os.environ` with typed reads. | [![PyPI](https://img.shields.io/pypi/v/craftsperson-env?label=PyPI&color=3775a9)](https://pypi.org/project/craftsperson-env) ![Python](https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white) |
 
 ## Stack
