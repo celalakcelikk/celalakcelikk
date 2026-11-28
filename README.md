@@ -1,10 +1,11 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Celal%20Akcelik&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Data%20Scientist&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Celal Akcelik, AI Engineer and Data Scientist"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=180&section=header&text=Celal%20Akcelik&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=Senior%20Data%20Scientist%20%C2%B7%20AI%2FML%20Engineer&descSize=18&descAlignY=58&animation=fadeIn" width="100%" alt="Celal Akcelik, Senior Data Scientist and AI/ML Engineer"/>
 
-**I build LLM agents, RAG assistants and ML models that run in production.**
+**I build LLM agents, RAG assistants and ML models that run in production.**<br/>
+Open to freelance work on forecasting, NLP, RAG and AI agents.
 
-<a href="https://linkedin.com/in/celalakcelik"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://kaggle.com/celalakcelik"><img src="https://img.shields.io/badge/Kaggle-Profile-20beff?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a> <a href="mailto:celalakcelikk@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="https://www.upwork.com/freelancers/~01de302e9cf5c4a0b6"><img src="https://img.shields.io/badge/Upwork-Hire%20me-14a800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork"/></a> <a href="https://linkedin.com/in/celalakcelik"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a> <a href="https://kaggle.com/celalakcelik"><img src="https://img.shields.io/badge/Kaggle-Profile-20beff?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/></a> <a href="mailto:celalakcelikk@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 
 </div>
 
